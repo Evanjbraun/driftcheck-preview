@@ -1,6 +1,6 @@
 # DriftCheck 🔍
 
-![DriftCheck](img/driftcheck.png)
+![DriftCheck](img/driftCheck.png)
 
 
 
